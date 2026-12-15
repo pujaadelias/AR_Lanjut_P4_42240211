@@ -2,7 +2,7 @@
   "device_id": "QUADKEY-NODE-01",
   "mahasiswa_nama": "PUJA ADELIA SURYADI",
   "mahasiswa_nim": "42240211",
-  "status_alarm": "AMAN",
+  "status_alarm": "DARURAT",
   "pesan": "Unit terpantau normal dari Cloud Endpoint",
   "model_scale": 0.18,
   "latitude": -6.71553,
