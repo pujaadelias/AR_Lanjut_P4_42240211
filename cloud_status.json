@@ -1,11 +1,10 @@
 {
-  "device_id": "QUADKEY-NODE-01",
+  "device_id": "LAB-NODE-01",
   "mahasiswa_nama": "PUJA ADELIA SURYADI",
   "mahasiswa_nim": "42240211",
-  "status_alarm": "DARURAT",
-  "pesan": "Unit terpantau normal dari Cloud Endpoint",
-  "model_scale": 0.18,
-  "latitude": -6.71553,
-  "longitude": 108.55221,
-  "updated_at": "2026-12-15T20:50:00+07:00"
+  "status_alarm": "AMAN",
+  "pesan": "Data tersinkron langsung dari GitHub Cloud JSON",
+  "suhu": 26.8,
+  "kelembapan": 58,
+  "model_scale": 0.25
 }
